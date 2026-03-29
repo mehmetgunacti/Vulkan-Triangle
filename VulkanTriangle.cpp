@@ -1,5 +1,15 @@
-// VulkanTriangle.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+// 1. Create Vulkan instance + surface (GLFW) <-- we've done this
+// 2. Pick physical device + create logical device <-- we are here
+// 3. Create swapchain (images for rendering)
+// 4. Create render pass
+// 5. Create graphics pipeline (vertex + fragment shaders)
+//		create .spv files with:
+//			glslc triangle.vert -o triangle.vert.spv
+//			glslc triangle.frag - o triangle.frag.spv
+// 6. Create framebuffers for swapchain images
+// 7. Create vertex buffer with triangle data
+// 8. Record command buffers to draw triangle
+// 9. Main loop: acquire image, submit command buffer, present
 
 #include <iostream>
 
@@ -7,14 +17,3 @@ int main()
 {
     std::cout << "Hello World!\n";
 }
-
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
-
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
